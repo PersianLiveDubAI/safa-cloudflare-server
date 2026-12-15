@@ -1,0 +1,8 @@
+name = "safa-cloudflare-server"
+main = "src/index.js"
+compatibility_date = "2026-12-15"
+
+[vars]
+GEMINI_MODEL = "gemini-2.0-flash"
+# Optional: comma-separated browser origins, e.g. https://example.com
+# ALLOWED_ORIGINS = "https://example.com"
